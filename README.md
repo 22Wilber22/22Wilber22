@@ -13,7 +13,7 @@ Full Stack Developer junior · El Salvador · construyendo herramientas de IA
 
 - Desarrollador Full Stack junior, recién graduado, de El Salvador.
 - Trabajo con JavaScript, React, Node.js, C# .NET, Crystal Reports, n8n y Railway.
-- En mis repositorios también uso Go, Python, TypeScript, Vite, Supabase y MySQL.
+- En mis repositorios también uso Vite, Supabase y MySQL.
 
 ## Stack
 
@@ -23,7 +23,6 @@ Full Stack Developer junior · El Salvador · construyendo herramientas de IA
     <td>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
     </td>
   </tr>
@@ -33,8 +32,6 @@ Full Stack Developer junior · El Salvador · construyendo herramientas de IA
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
     </td>
   </tr>
   <tr>
