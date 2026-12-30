@@ -12,7 +12,8 @@ Full Stack Developer junior · El Salvador · construyendo herramientas de IA
 ## Sobre mí
 
 - Desarrollador Full Stack junior, recién graduado, de El Salvador.
-- Trabajo con JavaScript, React, Node.js, C# .NET, Crystal Reports, n8n y Railway.
+- Trabajo con JavaScript, React, Node.js, n8n y Railway.
+- Uso C# y .NET para reportes con Crystal Reports.
 - En mis repositorios también uso Vite, Supabase y MySQL.
 
 ## Stack
@@ -30,8 +31,6 @@ Full Stack Developer junior · El Salvador · construyendo herramientas de IA
     <td valign="top"><strong>Backend</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-      <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
     </td>
   </tr>
   <tr>
@@ -39,6 +38,13 @@ Full Stack Developer junior · El Salvador · construyendo herramientas de IA
     <td>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Reportes</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+      <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
       <img src="https://img.shields.io/badge/Crystal%20Reports-1B4F72?style=flat-square" alt="Crystal Reports" />
     </td>
   </tr>
